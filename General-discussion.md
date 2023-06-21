@@ -1,6 +1,4 @@
-#### Discussions, to-do lists and feature requests
-
-Let's maintain a to-do list here.
+#### TODO and feature requests
 
 * ~~add columns to `make_threshold_profile()` output for isolated components~~
 * implement sampling of large surveys to estimates connected component stats
@@ -10,6 +8,8 @@ Let's maintain a to-do list here.
 * README badges for CRAN tests passing
 * accept both US and UK spelling for function arguments like `polarisation`
 * add examples in object documentation
-* add a "get started" section to website, as well as "usage" and vignettes
+* add a _get started_ section to website, as well as _usage_ and _vignettes_
 * add data cleaning module, preprocessing side in R routines
-* still hard-coding item scale in synthetic data module
+* still hard-coding item scales in `make_synthetic_data`, need to generalise
+* decide on a convention for how many significant figures to return from C++ routines
+* `make_synthetic_data` should show polarisation in items
