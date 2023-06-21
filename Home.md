@@ -1,4 +1,4 @@
-#### Welcome to the surveygraph R package wiki
+#### Discussions, to-do lists and feature requests
 
 Let's maintain a to-do list here.
 
