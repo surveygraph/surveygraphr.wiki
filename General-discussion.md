@@ -5,8 +5,13 @@
 * sample survey by default, turn off with `sample=FALSE` flag
 * ~~create a separate `graph.h` class in the C++ implementation to remove repetition~~
 * add data cleaning module, preprocessing side in R routines
+  1. detect and drop rows, columns with null or missing data
+  1. detect types that can't be coerced to be numeric
+  1. decide on minimum number of columns and rows (probably 1 and 1, respectively)
+  1. detect range of responses for each item, normalise accordingly
 * still hard-coding item scales in `make_synthetic_data`, need to generalise
 * decide on a convention for how many significant figures to return from C++ routines
+* add Euclidean distance measure of similarity, with corresponding option handling
 * `make_synthetic_data` should show polarisation in items
 * accept both US and UK spelling for function arguments like `polarisation`
 * add examples in object documentation
@@ -18,3 +23,4 @@
 * add a __Usage__ section to `README.md`
 * add an illustrative teaser figure in lieu of banner logo in `README.md`
 * add a __Gallery__ section in `README.md` showing a range of network illustrations
+* add authors and contributors to `README.md` and website
