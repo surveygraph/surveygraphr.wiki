@@ -16,6 +16,7 @@
 * `make_synthetic_data` should show polarisation in items
 * accept both US and UK spelling for function arguments like `polarisation`
 * add examples in object documentation
+* add a data directory for examples and testing
 * add test modules using `testthat` package
 * add `README.md` badge for code test coverage
 * add `README.md` badge for `R CMD check` passing
@@ -24,4 +25,5 @@
 * add a __Usage__ section to `README.md`
 * add an illustrative teaser figure in lieu of banner logo in `README.md`
 * add a __Gallery__ section in `README.md` showing a range of network illustrations
-* add authors and contributors to `README.md` and website
+* ~~add authors and contributors to `README.md` and website~~
+* ~~load with `library("surveygraph")` rather than `library("surveygraphr")`~~
