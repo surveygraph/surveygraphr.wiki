@@ -5,8 +5,9 @@
 * sample survey by default, turn off with `sample=FALSE` flag
 * ~~create a separate `graph.h` class in the C++ implementation to remove repetition~~
 * add data cleaning module, preprocessing side in R routines
+  1. check if object is of data frame with `is.data.frame`, coerce nested lists with `rbind`
+  1. detect and drop types, e.g. `NULL`, that can't be coerced to numeric or integer
   1. detect and drop rows, columns with null or missing data
-  1. detect types that can't be coerced to be numeric
   1. decide on minimum number of columns and rows (probably 1 and 1, respectively)
   1. detect range of responses for each item, normalise accordingly
 * still hard-coding item scales in `make_synthetic_data`, need to generalise
