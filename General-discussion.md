@@ -18,9 +18,10 @@
 * add examples in object documentation
 * add a data directory for examples and testing
 * add test modules using `testthat` package
-* add `README.md` badge for code test coverage
-* add `README.md` badge for `R CMD check` passing
+* ~~add `README.md` badge for code test coverage~~
+* ~~add `README.md` badge for `R CMD check` passing~~
 * add `README.md` badge for CRAN availability
+* use GitHub workflows for site with pkgdown.yaml rather than gh-pages branch
 * test on windows and linux platforms, as well as apple silicon
 * add a _Get started_ section to website, as well as an _Articles_ section for vignettes
 * add a __Usage__ section to `README.md`
