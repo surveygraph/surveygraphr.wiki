@@ -18,6 +18,7 @@
 * add examples in object documentation
 * add a data directory for examples and testing
 * add test modules using `testthat` package
+* decide on an initial version
 * ~~add `README.md` badge for code test coverage~~
 * ~~add `README.md` badge for `R CMD check` passing~~
 * add `README.md` badge for CRAN availability
