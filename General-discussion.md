@@ -22,7 +22,7 @@
 * ~~add `README.md` badge for `R CMD check` passing~~
 * add `README.md` badge for CRAN availability
 * use GitHub workflows for site with pkgdown.yaml rather than gh-pages branch
-* test on windows and linux platforms, as well as apple silicon
+* ~~test on windows, linux and macos platforms~~
 * add a _Get started_ section to website, as well as an _Articles_ section for vignettes
 * add a __Usage__ section to `README.md`
 * add an illustrative teaser figure in lieu of banner logo in `README.md`
