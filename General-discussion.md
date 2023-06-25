@@ -21,7 +21,7 @@
 * ~~add `README.md` badge for code test coverage~~
 * ~~add `README.md` badge for `R CMD check` passing~~
 * add `README.md` badge for CRAN availability
-* use GitHub workflows for site with pkgdown.yaml rather than gh-pages branch
+* ~~set up GitHub workflows for site with pkgdown.yaml rather than manually pushing to gh-pages branch~~
 * ~~test on windows, linux and macos platforms~~
 * add a _Get started_ section to website, as well as an _Articles_ section for vignettes
 * add a __Usage__ section to `README.md`
