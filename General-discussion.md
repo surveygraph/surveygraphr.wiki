@@ -30,3 +30,4 @@
 * add a __Gallery__ section in `README.md` showing a range of network illustrations
 * ~~add authors and contributors to `README.md` and website~~
 * ~~load with `library("surveygraph")` rather than `library("surveygraphr")`~~
+* make a bibliography with references in README
