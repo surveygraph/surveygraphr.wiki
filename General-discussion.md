@@ -24,7 +24,7 @@
 * add `README.md` badge for CRAN availability
 * ~~set up GitHub workflows for site with pkgdown.yaml rather than manually pushing to gh-pages branch~~
 * ~~test on windows, linux and macos platforms~~
-* add a _Get started_ section to website, as well as an _Articles_ section for vignettes
+* add a __Get started__ section to website, as well as an __Articles__ section for vignettes
 * add a __Usage__ section to `README.md`
 * add an illustrative teaser figure in lieu of banner logo in `README.md`
 * add a __Gallery__ section in `README.md` showing a range of network illustrations
